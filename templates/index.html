@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Loan Approval Prediction</title>
+</head>
+<body>
+
+<h2>Loan Approval Prediction</h2>
+
+<form action="/predict" method="post">
+
+Education:
+<select name="education">
+<option>Graduate</option>
+<option>Not Graduate</option>
+<option>Postgraduate</option>
+</select><br><br>
+
+Self Employed:
+<select name="self_employed">
+<option>Yes</option>
+<option>No</option>
+</select><br><br>
+
+No of Dependents:
+<input type="number" name="no_of_dependents"><br><br>
+
+Annual Income:
+<input type="number" name="income_annum"><br><br>
+
+Loan Amount:
+<input type="number" name="loan_amount"><br><br>
+
+Loan Term (Years):
+<input type="number" name="loan_term"><br><br>
+
+CIBIL Score:
+<input type="number" name="cibil_score"><br><br>
+
+Residential Assets Value:
+<input type="number" name="residential_assets_value"><br><br>
+
+Commercial Assets Value:
+<input type="number" name="commercial_assets_value"><br><br>
+
+<button type="submit">Predict</button>
+
+</form>
+
+<h3>{{ result }}</h3>
+
+</body>
+</html>
